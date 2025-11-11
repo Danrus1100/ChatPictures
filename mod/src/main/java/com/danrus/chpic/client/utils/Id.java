@@ -11,7 +11,7 @@ public class Id {
     }
 
     public static ResourceLocation cp(String path) {
-        return ResourceLocation.fromNamespaceAndPath("chpic", path);
+        return ResourceLocation.fromNamespaceAndPath("assets/chpic", path);
     }
 
     public static ResourceLocation pic(Picture picture) {

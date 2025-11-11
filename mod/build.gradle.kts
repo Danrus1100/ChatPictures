@@ -25,3 +25,22 @@ dependencies {
     implementation(project(":common"))
     include(project(":common"))
 }
+
+
+tasks.processResources {
+    inputs.property("id", property("mod.id"))
+    inputs.property("name", property("mod.name"))
+    inputs.property("version", property("mod.version"))
+    inputs.property("mcdep", property("mod.mc_range"))
+    inputs.property("minecraft_version", property("deps.mc"))
+
+    val map = mapOf(
+        "id" to property("mod.id"),
+        "name" to property("mod.name"),
+        "version" to property("mod.version"),
+        "mcdep" to property("mod.mc_range"),
+        "minecraft_version" to property("deps.mc")
+    )
+
+    filesMatching("fabric.mod.json") { expand(map) }
+}

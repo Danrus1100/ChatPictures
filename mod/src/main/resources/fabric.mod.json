@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "chpic",
+  "version": "${version}-MC-${minecraft_version}",
+  "name": "Chat Pictures",
+  "description": "Send pictures in Minecraft chat",
+  "authors": ["Danrus110_"],
+  "contact": {
+    "homepage": "https://modrinth.com/project/chat-pictures",
+    "sources": "https://github.com/Danrus1100/ChatPictures",
+    "issues": "https://github.com/Danrus1100/ChatPictures/issues",
+    "discord": "https://discord.gg/Fkp9Tqmm6F"
+  },
+  "license": "MIT",
+  "icon": "assets/chpic/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main" : [
+      "com.danrus.chpic.ChatPicturesCammon"
+    ],
+    "client": [
+      "com.danrus.chpic.client.ChatPicturesClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "chpic.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "minecraft": "${mcdep}"
+  }
+}
