@@ -55,7 +55,7 @@ public class PictureTransfer {
         }
     }
 
-    public Picture assemblePicture() {
+    public Picture assemble() {
         int totalSize = chunks.stream().mapToInt(chunk -> chunk.length).sum();
         byte[] pixels = new byte[totalSize];
         int offset = 0;

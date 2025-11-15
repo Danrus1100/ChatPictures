@@ -60,7 +60,7 @@ public class ClientPictureManager {
         if (transfer != null) {
             transfer.addChunk(chunkIndex, data);
             if (transfer.isComplete()) {
-                Picture picture = transfer.assemblePicture();
+                Picture picture = transfer.assemble();
                 registerPicture(new ClientPicture(
                         picture.getId(),
                         picture.getPixels(),

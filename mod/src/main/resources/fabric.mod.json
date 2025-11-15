@@ -16,7 +16,7 @@
   "environment": "client",
   "entrypoints": {
     "main" : [
-      "com.danrus.chpic.ChatPicturesCammon"
+      "com.danrus.chpic.ChatPicturesCommon"
     ],
     "client": [
       "com.danrus.chpic.client.ChatPicturesClient"

@@ -26,7 +26,7 @@ public class FabricPlatform implements Platform<FabricPlayer, FabricChatComponen
         if (nativePlayer instanceof ServerPlayer) {
             return new FabricPlayer((ServerPlayer) nativePlayer);
         }
-        throw new IllegalArgumentException("Invalid native player type: " + nativePlayer.getClass().getName());
+        throw new IllegalArgumentException("Invalid native player type: " + nativePlayer.getClass().getName() + ", must be ServerPlayer");
     }
 
     @Override
